@@ -31,6 +31,64 @@
   margin-top: 0.5rem;
 }
 
+.home-page .home-projects-label {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.home-projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.75rem auto 0;
+  width: min(640px, 92vw);
+}
+
+.home-project {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  flex: 1 1 260px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid #2f3a48;
+  border-radius: 10px;
+  background: rgba(12, 14, 18, 0.75);
+  backdrop-filter: blur(4px);
+  color: #f0f0f0;
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.home-project:hover,
+.home-project:focus-visible {
+  border-color: #6b7f99;
+  transform: translateY(-2px);
+}
+
+.home-project-name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.home-project-name::after {
+  content: " \2197";
+  color: #6b7f99;
+  font-weight: 400;
+}
+
+.home-project-blurb {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
 @media (min-width: 640px) {
   .home-page h1 {
     font-size: 3rem;
