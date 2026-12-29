@@ -1,9 +1,14 @@
 .home-page {
+  min-height: 100%;
+}
+
+.home-hero {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   height: 100%;
+  min-height: 420px;
   overflow: hidden;
 }
 
@@ -97,4 +102,82 @@
   .home-page p {
     font-size: 1.1rem;
   }
+}
+
+.home-info {
+  border-top: 1px solid #1f2733;
+  padding: 3rem 1rem 2rem;
+}
+
+.home-info-inner {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.home-page .home-info h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f0f0f0;
+  margin: 2rem 0 0.75rem;
+}
+
+.home-page .home-info h2:first-child {
+  margin-top: 0;
+}
+
+.home-page .home-lead {
+  color: #c7ccd4;
+  max-width: 68ch;
+}
+
+.home-info a {
+  color: #9fb4cf;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 0.75rem;
+}
+
+.home-card {
+  border: 1px solid #2f3a48;
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+  background: rgba(12, 14, 18, 0.75);
+}
+
+.home-card h3 {
+  font-size: 1rem;
+  color: #f0f0f0;
+}
+
+.home-page .home-card p {
+  font-size: 0.92rem;
+  margin-top: 0.35rem;
+}
+
+.home-data {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.5rem 1.5rem;
+}
+
+.home-data div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #1f2733;
+  padding: 0.45rem 0;
+}
+
+.home-data dt {
+  color: #8b95a3;
+  font-size: 0.9rem;
+}
+
+.home-data dd {
+  color: #e5e7eb;
+  font-size: 0.9rem;
+  text-align: right;
 }
